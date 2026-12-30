@@ -1,8 +1,6 @@
 # Portfolio của Dương Văn Chiến
 
-Xem trang: https://chien2007zzz-jpg.github.io/portfolio/
-
-Làm bằng React, Tailwind CSS và GSAP. Mỗi lần có thay đổi trên nhánh `main`, GitHub tự dựng lại trang sau khoảng một đến hai phút.
+Làm bằng React, Tailwind CSS và GSAP. Mỗi lần có thay đổi trên nhánh `main`, Netlify tự dựng lại trang sau khoảng một đến hai phút.
 
 ## Tự cập nhật ngay trên GitHub
 
@@ -14,7 +12,7 @@ Làm bằng React, Tailwind CSS và GSAP. Mỗi lần có thay đổi trên nhá
 | Ảnh chân dung | Thay 4 file `chan-dung-*.webp` trong `public/images/` (nền trong suốt, tỉ lệ 1400 × 1330) |
 | Hình minh họa dự án | Sửa `src/components/Thumb.jsx` |
 
-Mỗi dự án có đường dẫn riêng, ví dụ `.../portfolio/#du-an-3`.
+Mỗi dự án có đường dẫn riêng, ví dụ `.../#du-an-3`.
 
 Repo này công khai: che thông tin riêng (mã sinh viên, email, số điện thoại) trong PDF và ảnh trước khi tải lên.
 

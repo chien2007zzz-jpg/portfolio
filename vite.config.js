@@ -22,8 +22,14 @@ const evidence = Object.fromEntries(
     ]),
 )
 
+// Netlify tự điền biến URL lúc build; ảnh xem trước khi chia sẻ link cần địa chỉ đầy đủ.
+const siteUrl = {
+  name: 'site-url',
+  transformIndexHtml: { order: 'pre', handler: (html) => html.replaceAll('%SITE_URL%', process.env.URL || '.') },
+}
+
 export default defineConfig({
   base: './',
-  plugins: [react(), tailwindcss()],
+  plugins: [siteUrl, react(), tailwindcss()],
   define: { __REPORTS__: JSON.stringify(reports), __EVIDENCE__: JSON.stringify(evidence) },
 })
